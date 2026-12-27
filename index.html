@@ -1054,7 +1054,17 @@ function flake(c,x,y,r){ c.save(); c.translate(x,y); c.lineWidth=1.6; c.lineCap=
 function leafAt(c,x,y,len,rot,col){ c.save(); c.translate(x,y); c.rotate(rot); c.fillStyle=col; leafP(c,len); c.fill(); c.strokeStyle='rgba(60,20,10,.28)'; c.lineWidth=1.2; c.beginPath(); c.moveTo(0,-len/2); c.lineTo(0,len/2); c.stroke(); c.restore(); }
 function blossomAt(c,x,y,r,col,mid){ c.save(); c.translate(x,y); for(var i=0;i<5;i++){ c.rotate(1.2566); c.fillStyle=col; c.beginPath(); c.arc(0,-r*.62,r*.5,0,6.3); c.fill(); } c.fillStyle=mid; c.beginPath(); c.arc(0,0,r*.28,0,6.3); c.fill(); c.restore(); }
 function bigText(c,w,h,line1,line2,col1,col2,size){ c.textAlign='center'; c.textBaseline='middle'; c.fillStyle=col1; c.font='800 '+(size||32)+'px "Bricolage Grotesque","Trebuchet MS",sans-serif'; c.fillText(line1,w/2,h/2-6); c.fillStyle=col2; c.font='500 15px "DM Sans",sans-serif'; c.fillText(line2,w/2,h/2+26); }
+function fitScratch(){
+  var card = $('card'), msg = $('msg');
+  card.style.transition = 'none'; card.style.minHeight = ''; msg.style.fontSize = '';
+  var top = 0, el = card; while(el){ top += el.offsetTop; el = el.offsetParent; }
+  var avail = Math.max(300, window.innerHeight - top - 108);
+  var fs = parseFloat(getComputedStyle(msg).fontSize) || 24;
+  while(card.scrollHeight > avail && fs > 13){ fs -= 1; msg.style.fontSize = fs + 'px'; }
+  card.style.minHeight = avail + 'px';
+}
 function setupFoil(){
+  fitScratch();
   var card = $('card'), d = Math.min(window.devicePixelRatio||1,2), w = card.offsetWidth, h = card.offsetHeight, sk = state.foilSkin, i, c = fc;
   foil.width = w*d; foil.height = h*d; c.setTransform(d,0,0,d,0,0); c.globalCompositeOperation = 'source-over';
   if(sk==='scratch' && state.foilImg && state.foilImg.complete && state.foilImg.naturalWidth){
@@ -1154,13 +1164,14 @@ function finishReveal(){
   var card = $('card'); card.classList.remove('glow'); void card.offsetWidth; card.classList.add('glow');
   if(state.theme==='winter'||state.theme==='christmas') emit(innerWidth/2,-10,90,{angle:Math.PI/2,spread:2.6,speed:3,g:.04,shapes:['dot','star'],colors:['#ffffff','#bcdcec','#8fc0d6'],size:7,life:5000,drag:.996});
   var n = wave(), run = state.run;
-  setTimeout(function(){ if(run===state.run) foil.style.display='none'; }, 750);
+  setTimeout(function(){ if(run===state.run){ foil.style.display='none'; var cd=$('card'); cd.style.transition='min-height .6s'; cd.style.minHeight=''; } }, 750);
   later(function(){ $('fine').classList.add('on'); }, 350 + n*70 + 500);
   if(state.w && state.w.next && state.stage!==2){ later(function(){ $('nextbtn').classList.add('on'); }, 350 + n*70 + 1100); return; }
   later(function(){ $('again').classList.add('on'); }, 350 + n*70 + 1100);
   if(!state.preview) setOpened(state.week, true);
 }
 function fillCard(w){
+  $('msg').style.fontSize = ''; $('card').style.minHeight = '';
   $('tag').textContent = w.tag; $('badgeNum').textContent = state.week; buildMsg(w.text);
   $('fine').innerHTML = ''; var b = document.createElement('b'); b.textContent = 'Apró betű: '; $('fine').appendChild(b); $('fine').appendChild(document.createTextNode(w.fine));
 }
