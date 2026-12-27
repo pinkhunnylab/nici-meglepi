@@ -1,0 +1,479 @@
+[
+ {
+  "n": 1,
+  "date": "2026-12-28",
+  "type": "plugs",
+  "emoji": "🎄",
+  "subject": "Karácsonyi meglepi, Nici! 🎄",
+  "hook": "Öt konnektor, egy működik. Szerencsét!",
+  "ready": true
+ },
+ {
+  "n": 2,
+  "date": "2027-01-01",
+  "type": "balloon",
+  "emoji": "🎈",
+  "subject": "Boldog új évet, Nici! 🥳",
+  "hook": "Van egy lufi. Kérlek, bánj vele szépen.",
+  "ready": true
+ },
+ {
+  "n": 3,
+  "date": "2027-01-04",
+  "type": "snow",
+  "emoji": "❄️",
+  "subject": "Nici, ez neked jött",
+  "hook": "Hó van. Valamit el kell takarítanod.",
+  "ready": true
+ },
+ {
+  "n": 4,
+  "date": "2027-01-11",
+  "type": "ice",
+  "emoji": "🧊",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Valami be van fagyva. Olvaszd ki!",
+  "ready": true
+ },
+ {
+  "n": 5,
+  "date": "2027-01-18",
+  "type": "car",
+  "emoji": "🚗",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "A kocsid be van havazva. Lapátolj!",
+  "ready": true
+ },
+ {
+  "n": 6,
+  "date": "2027-01-25",
+  "type": "match",
+  "emoji": "🧩",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Párosítós feladat. Gyerekjáték neked (remélem).",
+  "ready": true
+ },
+ {
+  "n": 7,
+  "date": "2027-02-01",
+  "type": "quiz",
+  "emoji": "❓",
+  "subject": "Ne hagyd ki, Nici ❤️",
+  "hook": "Egy kérdés. Csak egy. Nem lesz nehéz (talán).",
+  "ready": true
+ },
+ {
+  "n": 8,
+  "date": "2027-02-08",
+  "type": "rose",
+  "emoji": "🌹",
+  "subject": "Itt a heti meglepid",
+  "hook": "Valaki rózsát küld. Nem én, hanem az oldal. 🤣",
+  "ready": true
+ },
+ {
+  "n": 9,
+  "date": "2027-02-15",
+  "type": "envelope",
+  "emoji": "💌",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Levelet kaptál. Bontsd ki nyugodtan.",
+  "ready": true
+ },
+ {
+  "n": 10,
+  "date": "2027-02-22",
+  "type": "scratch",
+  "emoji": "🪙",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Kapard le, de tényleg mindet!",
+  "ready": true
+ },
+ {
+  "n": 11,
+  "date": "2027-03-01",
+  "type": "slot",
+  "emoji": "🎰",
+  "subject": "Nici, ez neked jött",
+  "hook": "Húzd meg a kart. Ki tudja, mi jön ki.",
+  "ready": true
+ },
+ {
+  "n": 12,
+  "date": "2027-03-08",
+  "type": "tulip",
+  "emoji": "🌷",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Ma egy virág vár rád.",
+  "ready": true
+ },
+ {
+  "n": 13,
+  "date": "2027-03-15",
+  "type": "blossom",
+  "emoji": "🌸",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Valami kihajtott. Nézd meg, mi az.",
+  "ready": true
+ },
+ {
+  "n": 14,
+  "date": "2027-03-22",
+  "type": "hunt",
+  "emoji": "🥚",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Tojásvadászat! Keresd meg, amit elbújtam.",
+  "ready": true
+ },
+ {
+  "n": 15,
+  "date": "2027-03-29",
+  "type": "egg",
+  "emoji": "🐣",
+  "subject": "Ne hagyd ki, Nici ❤️",
+  "hook": "Egy tojás. Kopogtasd meg, és meglátod.",
+  "ready": true
+ },
+ {
+  "n": 16,
+  "date": "2027-04-05",
+  "type": "cookie",
+  "emoji": "🥠",
+  "subject": "Itt a heti meglepid",
+  "hook": "Egy süti, benne valami üzenet. Törd el!",
+  "ready": true
+ },
+ {
+  "n": 17,
+  "date": "2027-04-12",
+  "type": "balloon",
+  "emoji": "🎈",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Van egy lufi. Kérlek, bánj vele szépen.",
+  "ready": true
+ },
+ {
+  "n": 18,
+  "date": "2027-04-19",
+  "type": "scratch",
+  "emoji": "🪙",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Kapard le, de tényleg mindet!",
+  "ready": true
+ },
+ {
+  "n": 19,
+  "date": "2027-04-26",
+  "type": "diaper",
+  "emoji": "🍼",
+  "subject": "Nici, ez neked jött",
+  "hook": "Anyai feladat. Te profi vagy benne.",
+  "ready": true
+ },
+ {
+  "n": 20,
+  "date": "2027-05-03",
+  "type": "blossom",
+  "emoji": "🌸",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Valami kihajtott. Nézd meg, mi az.",
+  "ready": true
+ },
+ {
+  "n": 21,
+  "date": "2027-05-10",
+  "type": "gift",
+  "emoji": "🎁",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Csomagot kaptál. Bontsd ki!",
+  "ready": true
+ },
+ {
+  "n": 22,
+  "date": "2027-05-17",
+  "type": "match",
+  "emoji": "🧩",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Párosítós feladat. Gyerekjáték neked (remélem).",
+  "ready": true
+ },
+ {
+  "n": 23,
+  "date": "2027-05-24",
+  "type": "cookie",
+  "emoji": "🥠",
+  "subject": "Ne hagyd ki, Nici ❤️",
+  "hook": "Egy süti, benne valami üzenet. Törd el!",
+  "ready": true
+ },
+ {
+  "n": 24,
+  "date": "2027-05-31",
+  "type": "balloon",
+  "emoji": "🎈",
+  "subject": "Itt a heti meglepid",
+  "hook": "Van egy lufi. Kérlek, bánj vele szépen.",
+  "ready": true
+ },
+ {
+  "n": 25,
+  "date": "2027-06-07",
+  "type": "sand",
+  "emoji": "🏖️",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Nyaralós hangulat. Túrd fel a homokot.",
+  "ready": true
+ },
+ {
+  "n": 26,
+  "date": "2027-06-14",
+  "type": "melon",
+  "emoji": "🍉",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Vágd fel a dinnyét, és nézd meg, mi van benne.",
+  "ready": true
+ },
+ {
+  "n": 27,
+  "date": "2027-06-21",
+  "type": "scratch",
+  "emoji": "🪙",
+  "subject": "Nici, ez neked jött",
+  "hook": "Kapard le, de tényleg mindet!",
+  "ready": true
+ },
+ {
+  "n": 28,
+  "date": "2027-06-28",
+  "type": "match",
+  "emoji": "🧩",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Párosítós feladat. Gyerekjáték neked (remélem).",
+  "ready": true
+ },
+ {
+  "n": 29,
+  "date": "2027-07-05",
+  "type": "ice",
+  "emoji": "🧊",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Valami be van fagyva. Olvaszd ki!",
+  "ready": true
+ },
+ {
+  "n": 30,
+  "date": "2027-07-12",
+  "type": "cake",
+  "emoji": "🎂",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Torta! Fújd el, mielőtt elolvad.",
+  "ready": true
+ },
+ {
+  "n": 31,
+  "date": "2027-07-19",
+  "type": "heart",
+  "emoji": "❤️",
+  "subject": "Ne hagyd ki, Nici ❤️",
+  "hook": "Egy szív. Vigyázz rá.",
+  "ready": true
+ },
+ {
+  "n": 32,
+  "date": "2027-07-26",
+  "type": "quiz",
+  "emoji": "❓",
+  "subject": "Itt a heti meglepid",
+  "hook": "Egy kérdés. Csak egy. Nem lesz nehéz (talán).",
+  "ready": true
+ },
+ {
+  "n": 33,
+  "date": "2027-08-02",
+  "type": "sand",
+  "emoji": "🏖️",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Nyaralós hangulat. Túrd fel a homokot.",
+  "ready": true
+ },
+ {
+  "n": 34,
+  "date": "2027-08-09",
+  "type": "gift",
+  "emoji": "🎁",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Csomagot kaptál. Bontsd ki!",
+  "ready": true
+ },
+ {
+  "n": 35,
+  "date": "2027-08-16",
+  "type": "slot",
+  "emoji": "🎰",
+  "subject": "Nici, ez neked jött",
+  "hook": "Húzd meg a kart. Ki tudja, mi jön ki.",
+  "ready": true
+ },
+ {
+  "n": 36,
+  "date": "2027-08-23",
+  "type": "balloon",
+  "emoji": "🎈",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Van egy lufi. Kérlek, bánj vele szépen.",
+  "ready": true
+ },
+ {
+  "n": 37,
+  "date": "2027-08-30",
+  "type": "envelope",
+  "emoji": "💌",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Levelet kaptál. Bontsd ki nyugodtan.",
+  "ready": true
+ },
+ {
+  "n": 38,
+  "date": "2027-09-06",
+  "type": "cookie",
+  "emoji": "🥠",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Egy süti, benne valami üzenet. Törd el!",
+  "ready": false
+ },
+ {
+  "n": 39,
+  "date": "2027-09-13",
+  "type": "leaves",
+  "emoji": "🍂",
+  "subject": "Ne hagyd ki, Nici ❤️",
+  "hook": "Hullanak a levelek. Söpörd el őket.",
+  "ready": true
+ },
+ {
+  "n": 40,
+  "date": "2027-09-20",
+  "type": "tree",
+  "emoji": "🌳",
+  "subject": "Itt a heti meglepid",
+  "hook": "Rázd meg a fát, és nézd, mi esik le.",
+  "ready": false
+ },
+ {
+  "n": 41,
+  "date": "2027-09-27",
+  "type": "treasure",
+  "emoji": "🗺️",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Kincskeresés. Ások vagy ásol? Mindegy, ássál.",
+  "ready": true
+ },
+ {
+  "n": 42,
+  "date": "2027-10-04",
+  "type": "fire",
+  "emoji": "🔥",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Rakj tüzet, és meglátod, mi jön.",
+  "ready": true
+ },
+ {
+  "n": 43,
+  "date": "2027-10-11",
+  "type": "cookie",
+  "emoji": "🥠",
+  "subject": "Nici, ez neked jött",
+  "hook": "Egy süti, benne valami üzenet. Törd el!",
+  "ready": true
+ },
+ {
+  "n": 44,
+  "date": "2027-10-18",
+  "type": "balloon",
+  "emoji": "🎈",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Van egy lufi. Kérlek, bánj vele szépen.",
+  "ready": false
+ },
+ {
+  "n": 45,
+  "date": "2027-10-25",
+  "type": "pumpkin",
+  "emoji": "🎃",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Egy tök. Nézz bele, ha mersz.",
+  "ready": true
+ },
+ {
+  "n": 46,
+  "date": "2027-11-01",
+  "type": "scratch",
+  "emoji": "🪙",
+  "subject": "Kicsit játszanod kell, Nici",
+  "hook": "Kapard le, de tényleg mindet!",
+  "ready": true
+ },
+ {
+  "n": 47,
+  "date": "2027-11-08",
+  "type": "pinata",
+  "emoji": "🪅",
+  "subject": "Boldog szülinapot, Nici! 🥳",
+  "hook": "Üsd a piñatát, ahogy csak bírod.",
+  "ready": true
+ },
+ {
+  "n": 48,
+  "date": "2027-11-12",
+  "type": "cake",
+  "emoji": "🎂",
+  "subject": "Boldog szülinapot, Nici! 🥳",
+  "hook": "Torta! Fújd el, mielőtt elolvad.",
+  "ready": true
+ },
+ {
+  "n": 49,
+  "date": "2027-11-15",
+  "type": "match",
+  "emoji": "🧩",
+  "subject": "Nici, van egy meglepid 🎁",
+  "hook": "Párosítós feladat. Gyerekjáték neked (remélem).",
+  "ready": true
+ },
+ {
+  "n": 50,
+  "date": "2027-11-22",
+  "type": "gift",
+  "emoji": "🎁",
+  "subject": "Hétfői meglepi, Nici!",
+  "hook": "Csomagot kaptál. Bontsd ki!",
+  "ready": true
+ },
+ {
+  "n": 51,
+  "date": "2027-11-29",
+  "type": "gift",
+  "emoji": "🎁",
+  "subject": "Nici, ez neked jött",
+  "hook": "Csomagot kaptál. Bontsd ki!",
+  "ready": true
+ },
+ {
+  "n": 52,
+  "date": "2027-12-06",
+  "type": "schedule",
+  "emoji": "⏰",
+  "subject": "Nyisd ki, mert érdekes lesz 😁",
+  "hook": "Napirend. Rendbe kell tenned valamit.",
+  "ready": true
+ },
+ {
+  "n": 53,
+  "date": "2027-12-13",
+  "type": "door",
+  "emoji": "🚪",
+  "subject": "Nici! Új üzi érkezett",
+  "hook": "Az utolsó ajtó. Nyisd ki.",
+  "ready": true
+ }
+]
