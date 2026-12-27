@@ -887,7 +887,7 @@ var FOILIMG = new Image(); FOILIMG.src = 'family.jpg';
 var WEEK_MS = 7*864e5;
 var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var state = {week:1, preview:false, run:0, busy:false, done:false, theme:'', type:'gift', mode:'balloon', foilSkin:'scratch', door:1, taps:0, hits:0, lit:0, skin:''};
-function currentWeek(){ var now = Date.now(), c = 0; for(var i=1;i<=NW;i++){ if(entryDate(i).getTime() <= now) c = i; else break; } return c; }
+function currentWeek(){ var dm = /[?&]demo=(\d{1,2})/.exec(location.search); if(dm){ return Math.min(NW, Math.max(1, +dm[1])); } var now = Date.now(), c = 0; for(var i=1;i<=NW;i++){ if(entryDate(i).getTime() <= now) c = i; else break; } return c; }
 function unlockDate(n){ return entryDate(n); }
 function fmt(d){ return d.toLocaleDateString('hu-HU',{weekday:'long',month:'long',day:'numeric'}); }
 function wasOpened(n){ try{ return localStorage.getItem('nn-open-'+n)==='1'; }catch(e){ return false; } }
