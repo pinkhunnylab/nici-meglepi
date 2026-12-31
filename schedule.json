@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "type": "plugs",
   "emoji": "\ud83c\udf84",
-  "subject": "Kar\u00e1csonyi meglepi, Nici!",
+  "subject": "Kar\u00e1csonyi meglepi!",
   "hook": "\u00d6t konnektor, egy m\u0171k\u00f6dik. Szerencs\u00e9t!",
   "ready": true
  },
@@ -13,7 +13,7 @@
   "date": "2027-01-01",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Boldog \u00faj \u00e9vet, Nici!",
+  "subject": "Boldog \u00faj \u00e9vet!",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": true
  },
@@ -22,7 +22,7 @@
   "date": "2027-01-04",
   "type": "snow",
   "emoji": "\u2744\ufe0f",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "H\u00f3 van. Valamit el kell takar\u00edtanod.",
   "ready": true
  },
@@ -40,7 +40,7 @@
   "date": "2027-01-18",
   "type": "car",
   "emoji": "\ud83d\ude97",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "A kocsid be van havazva. Lap\u00e1tolj!",
   "ready": true
  },
@@ -49,7 +49,7 @@
   "date": "2027-01-25",
   "type": "match",
   "emoji": "\ud83e\udde9",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "P\u00e1ros\u00edt\u00f3s feladat. Gyerekj\u00e1t\u00e9k neked (rem\u00e9lem).",
   "ready": true
  },
@@ -58,7 +58,7 @@
   "date": "2027-02-01",
   "type": "quiz",
   "emoji": "\u2753",
-  "subject": "Ne hagyd ki, Nici",
+  "subject": "Ne hagyd ki",
   "hook": "Egy k\u00e9rd\u00e9s. Csak egy. Nem lesz neh\u00e9z (tal\u00e1n).",
   "ready": true
  },
@@ -76,7 +76,7 @@
   "date": "2027-02-15",
   "type": "envelope",
   "emoji": "\ud83d\udc8c",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "Levelet kapt\u00e1l. Bontsd ki nyugodtan.",
   "ready": true
  },
@@ -85,7 +85,7 @@
   "date": "2027-02-22",
   "type": "scratch",
   "emoji": "\ud83e\ude99",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "Kapard le, de t\u00e9nyleg mindet!",
   "ready": true
  },
@@ -94,7 +94,7 @@
   "date": "2027-03-01",
   "type": "slot",
   "emoji": "\ud83c\udfb0",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "H\u00fazd meg a kart. Ki tudja, mi j\u00f6n ki.",
   "ready": true
  },
@@ -112,7 +112,7 @@
   "date": "2027-03-15",
   "type": "blossom",
   "emoji": "\ud83c\udf38",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Valami kihajtott. N\u00e9zd meg, mi az.",
   "ready": true
  },
@@ -121,7 +121,7 @@
   "date": "2027-03-22",
   "type": "hunt",
   "emoji": "\ud83e\udd5a",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "Toj\u00e1svad\u00e1szat! Keresd meg, amit elb\u00fajtam.",
   "ready": true
  },
@@ -130,7 +130,7 @@
   "date": "2027-03-29",
   "type": "egg",
   "emoji": "\ud83d\udc23",
-  "subject": "Ne hagyd ki, Nici",
+  "subject": "Ne hagyd ki",
   "hook": "Egy toj\u00e1s. Kopogtasd meg, \u00e9s megl\u00e1tod.",
   "ready": true
  },
@@ -148,7 +148,7 @@
   "date": "2027-04-12",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": true
  },
@@ -157,7 +157,7 @@
   "date": "2027-04-19",
   "type": "scratch",
   "emoji": "\ud83e\ude99",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "Kapard le, de t\u00e9nyleg mindet!",
   "ready": true
  },
@@ -166,7 +166,7 @@
   "date": "2027-04-26",
   "type": "diaper",
   "emoji": "\ud83c\udf7c",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "Anyai feladat. Te profi vagy benne.",
   "ready": true
  },
@@ -184,7 +184,7 @@
   "date": "2027-05-10",
   "type": "gift",
   "emoji": "\ud83c\udf81",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Csomagot kapt\u00e1l. Bontsd ki!",
   "ready": true
  },
@@ -193,7 +193,7 @@
   "date": "2027-05-17",
   "type": "match",
   "emoji": "\ud83e\udde9",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "P\u00e1ros\u00edt\u00f3s feladat. Gyerekj\u00e1t\u00e9k neked (rem\u00e9lem).",
   "ready": true
  },
@@ -202,7 +202,7 @@
   "date": "2027-05-24",
   "type": "cookie",
   "emoji": "\ud83e\udd60",
-  "subject": "Ne hagyd ki, Nici",
+  "subject": "Ne hagyd ki",
   "hook": "Egy s\u00fcti, benne valami \u00fczenet. T\u00f6rd el!",
   "ready": true
  },
@@ -220,7 +220,7 @@
   "date": "2027-06-07",
   "type": "sand",
   "emoji": "\ud83c\udfd6\ufe0f",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "Nyaral\u00f3s hangulat. T\u00fard fel a homokot.",
   "ready": true
  },
@@ -229,7 +229,7 @@
   "date": "2027-06-14",
   "type": "melon",
   "emoji": "\ud83c\udf49",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "V\u00e1gd fel a dinny\u00e9t, \u00e9s n\u00e9zd meg, mi van benne.",
   "ready": true
  },
@@ -238,7 +238,7 @@
   "date": "2027-06-21",
   "type": "scratch",
   "emoji": "\ud83e\ude99",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "Kapard le, de t\u00e9nyleg mindet!",
   "ready": true
  },
@@ -256,7 +256,7 @@
   "date": "2027-07-05",
   "type": "ice",
   "emoji": "\ud83e\uddca",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Valami be van fagyva. Olvaszd ki!",
   "ready": true
  },
@@ -265,7 +265,7 @@
   "date": "2027-07-12",
   "type": "cake",
   "emoji": "\ud83c\udf82",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "Torta! F\u00fajd el, miel\u0151tt elolvad.",
   "ready": true
  },
@@ -274,7 +274,7 @@
   "date": "2027-07-19",
   "type": "heart",
   "emoji": "\u2764\ufe0f",
-  "subject": "Ne hagyd ki, Nici",
+  "subject": "Ne hagyd ki",
   "hook": "Egy sz\u00edv. Vigy\u00e1zz r\u00e1.",
   "ready": true
  },
@@ -292,7 +292,7 @@
   "date": "2027-08-02",
   "type": "sand",
   "emoji": "\ud83c\udfd6\ufe0f",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "Nyaral\u00f3s hangulat. T\u00fard fel a homokot.",
   "ready": true
  },
@@ -301,7 +301,7 @@
   "date": "2027-08-09",
   "type": "gift",
   "emoji": "\ud83c\udf81",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "Csomagot kapt\u00e1l. Bontsd ki!",
   "ready": true
  },
@@ -310,7 +310,7 @@
   "date": "2027-08-16",
   "type": "slot",
   "emoji": "\ud83c\udfb0",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "H\u00fazd meg a kart. Ki tudja, mi j\u00f6n ki.",
   "ready": true
  },
@@ -328,7 +328,7 @@
   "date": "2027-08-30",
   "type": "envelope",
   "emoji": "\ud83d\udc8c",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Levelet kapt\u00e1l. Bontsd ki nyugodtan.",
   "ready": true
  },
@@ -337,7 +337,7 @@
   "date": "2027-09-06",
   "type": "cookie",
   "emoji": "\ud83e\udd60",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "Egy s\u00fcti, benne valami \u00fczenet. T\u00f6rd el!",
   "ready": false
  },
@@ -346,7 +346,7 @@
   "date": "2027-09-13",
   "type": "leaves",
   "emoji": "\ud83c\udf42",
-  "subject": "Ne hagyd ki, Nici",
+  "subject": "Ne hagyd ki",
   "hook": "Hullanak a levelek. S\u00f6p\u00f6rd el \u0151ket.",
   "ready": true
  },
@@ -364,7 +364,7 @@
   "date": "2027-09-27",
   "type": "treasure",
   "emoji": "\ud83d\uddfa\ufe0f",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "Kincskeres\u00e9s. \u00c1sok vagy \u00e1sol? Mindegy, \u00e1ss\u00e1l.",
   "ready": true
  },
@@ -373,7 +373,7 @@
   "date": "2027-10-04",
   "type": "fire",
   "emoji": "\ud83d\udd25",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "Rakj t\u00fczet, \u00e9s megl\u00e1tod, mi j\u00f6n.",
   "ready": true
  },
@@ -382,7 +382,7 @@
   "date": "2027-10-11",
   "type": "cookie",
   "emoji": "\ud83e\udd60",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "Egy s\u00fcti, benne valami \u00fczenet. T\u00f6rd el!",
   "ready": true
  },
@@ -400,7 +400,7 @@
   "date": "2027-10-25",
   "type": "pumpkin",
   "emoji": "\ud83c\udf83",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Egy t\u00f6k. N\u00e9zz bele, ha mersz.",
   "ready": true
  },
@@ -409,7 +409,7 @@
   "date": "2027-11-01",
   "type": "scratch",
   "emoji": "\ud83e\ude99",
-  "subject": "Kicsit j\u00e1tszanod kell, Nici",
+  "subject": "Kicsit j\u00e1tszanod kell",
   "hook": "Kapard le, de t\u00e9nyleg mindet!",
   "ready": true
  },
@@ -418,7 +418,7 @@
   "date": "2027-11-08",
   "type": "pinata",
   "emoji": "\ud83e\ude85",
-  "subject": "Boldog sz\u00fclinapot, Nici!",
+  "subject": "Boldog sz\u00fclinapot!",
   "hook": "\u00dcsd a pi\u00f1at\u00e1t, ahogy csak b\u00edrod.",
   "ready": true
  },
@@ -427,7 +427,7 @@
   "date": "2027-11-12",
   "type": "cake",
   "emoji": "\ud83c\udf82",
-  "subject": "Boldog sz\u00fclinapot, Nici!",
+  "subject": "Boldog sz\u00fclinapot!",
   "hook": "Torta! F\u00fajd el, miel\u0151tt elolvad.",
   "ready": true
  },
@@ -436,7 +436,7 @@
   "date": "2027-11-15",
   "type": "match",
   "emoji": "\ud83e\udde9",
-  "subject": "Nici, van egy meglepid",
+  "subject": "Van egy meglepid",
   "hook": "P\u00e1ros\u00edt\u00f3s feladat. Gyerekj\u00e1t\u00e9k neked (rem\u00e9lem).",
   "ready": true
  },
@@ -445,7 +445,7 @@
   "date": "2027-11-22",
   "type": "gift",
   "emoji": "\ud83c\udf81",
-  "subject": "H\u00e9tf\u0151i meglepi, Nici!",
+  "subject": "H\u00e9tf\u0151i meglepi!",
   "hook": "Csomagot kapt\u00e1l. Bontsd ki!",
   "ready": true
  },
@@ -454,7 +454,7 @@
   "date": "2027-11-29",
   "type": "gift",
   "emoji": "\ud83c\udf81",
-  "subject": "Nici, ez neked j\u00f6tt",
+  "subject": "Ez neked j\u00f6tt",
   "hook": "Csomagot kapt\u00e1l. Bontsd ki!",
   "ready": true
  },
@@ -472,7 +472,7 @@
   "date": "2027-12-13",
   "type": "door",
   "emoji": "\ud83d\udeaa",
-  "subject": "Nici! \u00daj \u00fczi \u00e9rkezett",
+  "subject": "\u00daj \u00fczi \u00e9rkezett",
   "hook": "Az utols\u00f3 ajt\u00f3. Nyisd ki.",
   "ready": true
  }
