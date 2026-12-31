@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "type": "plugs",
   "emoji": "\ud83c\udf84",
-  "subject": "Kar\u00e1csonyi meglepi, Nici! \ud83c\udf84",
+  "subject": "Kar\u00e1csonyi meglepi, Nici!",
   "hook": "\u00d6t konnektor, egy m\u0171k\u00f6dik. Szerencs\u00e9t!",
   "ready": true
  },
@@ -13,7 +13,7 @@
   "date": "2027-01-01",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Boldog \u00faj \u00e9vet, Nici! \ud83e\udd73",
+  "subject": "Boldog \u00faj \u00e9vet, Nici!",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": true
  },
@@ -31,7 +31,7 @@
   "date": "2027-01-11",
   "type": "ice",
   "emoji": "\ud83e\uddca",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Valami be van fagyva. Olvaszd ki!",
   "ready": true
  },
@@ -58,7 +58,7 @@
   "date": "2027-02-01",
   "type": "quiz",
   "emoji": "\u2753",
-  "subject": "Ne hagyd ki, Nici \u2764\ufe0f",
+  "subject": "Ne hagyd ki, Nici",
   "hook": "Egy k\u00e9rd\u00e9s. Csak egy. Nem lesz neh\u00e9z (tal\u00e1n).",
   "ready": true
  },
@@ -76,7 +76,7 @@
   "date": "2027-02-15",
   "type": "envelope",
   "emoji": "\ud83d\udc8c",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "Levelet kapt\u00e1l. Bontsd ki nyugodtan.",
   "ready": true
  },
@@ -103,7 +103,7 @@
   "date": "2027-03-08",
   "type": "tulip",
   "emoji": "\ud83c\udf37",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Ma egy vir\u00e1g v\u00e1r r\u00e1d.",
   "ready": true
  },
@@ -130,7 +130,7 @@
   "date": "2027-03-29",
   "type": "egg",
   "emoji": "\ud83d\udc23",
-  "subject": "Ne hagyd ki, Nici \u2764\ufe0f",
+  "subject": "Ne hagyd ki, Nici",
   "hook": "Egy toj\u00e1s. Kopogtasd meg, \u00e9s megl\u00e1tod.",
   "ready": true
  },
@@ -148,7 +148,7 @@
   "date": "2027-04-12",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": true
  },
@@ -175,7 +175,7 @@
   "date": "2027-05-03",
   "type": "blossom",
   "emoji": "\ud83c\udf38",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Valami kihajtott. N\u00e9zd meg, mi az.",
   "ready": true
  },
@@ -202,7 +202,7 @@
   "date": "2027-05-24",
   "type": "cookie",
   "emoji": "\ud83e\udd60",
-  "subject": "Ne hagyd ki, Nici \u2764\ufe0f",
+  "subject": "Ne hagyd ki, Nici",
   "hook": "Egy s\u00fcti, benne valami \u00fczenet. T\u00f6rd el!",
   "ready": true
  },
@@ -220,7 +220,7 @@
   "date": "2027-06-07",
   "type": "sand",
   "emoji": "\ud83c\udfd6\ufe0f",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "Nyaral\u00f3s hangulat. T\u00fard fel a homokot.",
   "ready": true
  },
@@ -247,7 +247,7 @@
   "date": "2027-06-28",
   "type": "match",
   "emoji": "\ud83e\udde9",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "P\u00e1ros\u00edt\u00f3s feladat. Gyerekj\u00e1t\u00e9k neked (rem\u00e9lem).",
   "ready": true
  },
@@ -274,7 +274,7 @@
   "date": "2027-07-19",
   "type": "heart",
   "emoji": "\u2764\ufe0f",
-  "subject": "Ne hagyd ki, Nici \u2764\ufe0f",
+  "subject": "Ne hagyd ki, Nici",
   "hook": "Egy sz\u00edv. Vigy\u00e1zz r\u00e1.",
   "ready": true
  },
@@ -292,7 +292,7 @@
   "date": "2027-08-02",
   "type": "sand",
   "emoji": "\ud83c\udfd6\ufe0f",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "Nyaral\u00f3s hangulat. T\u00fard fel a homokot.",
   "ready": true
  },
@@ -319,7 +319,7 @@
   "date": "2027-08-23",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": true
  },
@@ -346,7 +346,7 @@
   "date": "2027-09-13",
   "type": "leaves",
   "emoji": "\ud83c\udf42",
-  "subject": "Ne hagyd ki, Nici \u2764\ufe0f",
+  "subject": "Ne hagyd ki, Nici",
   "hook": "Hullanak a levelek. S\u00f6p\u00f6rd el \u0151ket.",
   "ready": true
  },
@@ -364,7 +364,7 @@
   "date": "2027-09-27",
   "type": "treasure",
   "emoji": "\ud83d\uddfa\ufe0f",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "Kincskeres\u00e9s. \u00c1sok vagy \u00e1sol? Mindegy, \u00e1ss\u00e1l.",
   "ready": true
  },
@@ -391,7 +391,7 @@
   "date": "2027-10-18",
   "type": "balloon",
   "emoji": "\ud83c\udf88",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Van egy lufi. K\u00e9rlek, b\u00e1nj vele sz\u00e9pen.",
   "ready": false
  },
@@ -418,7 +418,7 @@
   "date": "2027-11-08",
   "type": "pinata",
   "emoji": "\ud83e\ude85",
-  "subject": "Boldog sz\u00fclinapot, Nici! \ud83e\udd73",
+  "subject": "Boldog sz\u00fclinapot, Nici!",
   "hook": "\u00dcsd a pi\u00f1at\u00e1t, ahogy csak b\u00edrod.",
   "ready": true
  },
@@ -427,7 +427,7 @@
   "date": "2027-11-12",
   "type": "cake",
   "emoji": "\ud83c\udf82",
-  "subject": "Boldog sz\u00fclinapot, Nici! \ud83e\udd73",
+  "subject": "Boldog sz\u00fclinapot, Nici!",
   "hook": "Torta! F\u00fajd el, miel\u0151tt elolvad.",
   "ready": true
  },
@@ -436,7 +436,7 @@
   "date": "2027-11-15",
   "type": "match",
   "emoji": "\ud83e\udde9",
-  "subject": "Nici, van egy meglepid \ud83c\udf81",
+  "subject": "Nici, van egy meglepid",
   "hook": "P\u00e1ros\u00edt\u00f3s feladat. Gyerekj\u00e1t\u00e9k neked (rem\u00e9lem).",
   "ready": true
  },
@@ -463,7 +463,7 @@
   "date": "2027-12-06",
   "type": "schedule",
   "emoji": "\u23f0",
-  "subject": "Nyisd ki, mert \u00e9rdekes lesz \ud83d\ude01",
+  "subject": "Nyisd ki, mert \u00e9rdekes lesz",
   "hook": "Napirend. Rendbe kell tenned valamit.",
   "ready": true
  },
